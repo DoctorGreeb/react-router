@@ -1,0 +1,21 @@
+.reg_log {
+    font-size: 2rem;
+}
+
+.error {
+    color: red;
+    background-color: #ffe6e6;
+    padding: 10px;
+    border: 1px solid red;
+    border-radius: 4px;
+    margin: 10px 0;
+}
+
+.success {
+    color: green;
+    background-color: #e6ffe6;
+    padding: 10px;
+    border: 1px solid green;
+    border-radius: 4px;
+    margin: 10px 0;
+}

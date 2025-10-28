@@ -1,0 +1,199 @@
+.main__content {
+    width: 100%;
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.main__content > div {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.fetchApiContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.loading {
+    margin-top: 10px;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+}
+
+.error {
+    margin-top: 10px;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+}
+
+.cardsItems {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.cardsItems h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.cardsContainer {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 10px;
+    max-height: calc(100vh - 200px);
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.card {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0;
+    padding: 15px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+    box-sizing: border-box;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 10px;
+    height: 60px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+}
+
+.card p {
+    font-size: 14px;
+    text-align: center;
+    margin: 5px 0;
+}
+
+.card .description {
+    height: 80px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    margin-bottom: 10px;
+}
+
+.imageContainer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.productImage {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    max-width: 100%;
+}
+
+.button {
+    background-color: #ff4444;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: background-color 0.2s ease;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #cc0000;
+}
+
+/* Стили для скроллбара */
+.cardsContainer::-webkit-scrollbar {
+    width: 8px;
+}
+
+.cardsContainer::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.cardsContainer::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.cardsContainer::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+@media (max-width: 768px) {
+    .cardsContainer {
+        gap: 15px;
+        max-height: calc(100vh - 150px);
+    }
+    
+    .card {
+        max-width: 250px;
+        min-height: 450px;
+        padding: 10px;
+    }
+    
+    .productImage {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cardsContainer {
+        gap: 10px;
+        max-height: calc(100vh - 120px);
+    }
+    
+    .card {
+        max-width: 100%;
+        min-height: auto;
+    }
+    
+    .main__content {
+        padding: 10px;
+    }
+}
